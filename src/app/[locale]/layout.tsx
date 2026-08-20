@@ -72,6 +72,9 @@ export async function generateMetadata({
       description: dict.meta.description,
     },
     robots: { index: true, follow: true },
+    other: {
+      "facebook-domain-verification": "3uqfnnp97y1ly4pnqkivgfz7vjorpo",
+    },
   };
 }
 
