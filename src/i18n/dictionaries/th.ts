@@ -1,4 +1,5 @@
 import type { Dictionary } from "../index";
+import privacy from "./privacy.th";
 
 const th: Dictionary = {
   meta: {
@@ -216,6 +217,8 @@ const th: Dictionary = {
     primary: "เริ่มใช้ฟรี 14 วัน",
     secondary: "ดูวิธีใช้งาน",
   },
+  privacy,
+
   footer: {
     tagline:
       "ระบบ COS ที่ช่วยแม่ค้าออนไลน์จัดการออเดอร์ ตั้งแต่ไลฟ์จนถึงจัดส่ง",

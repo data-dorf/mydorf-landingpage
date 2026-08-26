@@ -1,4 +1,5 @@
 import type { Dictionary } from "../index";
+import privacy from "./privacy.en";
 
 const en: Dictionary = {
   meta: {
@@ -227,6 +228,8 @@ const en: Dictionary = {
     primary: "Start 14-Day Free Trial",
     secondary: "See how it works",
   },
+  privacy,
+
   footer: {
     tagline:
       "The CRM that helps online sellers manage orders, from Live to delivery.",

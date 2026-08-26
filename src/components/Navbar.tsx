@@ -23,7 +23,18 @@ const SECTION_HREFS = [
   "#contact",
 ];
 
-export function Navbar({ dict, locale }: { dict: Dictionary; locale: string }) {
+interface NavbarProps {
+  dict: Dictionary;
+  locale: string;
+  /**
+   * Prefix for the in-page section links. Empty on the home page (plain
+   * fragments); sub-pages such as /privacy pass `/${locale}` so the links
+   * navigate home and then scroll, instead of pointing at nothing.
+   */
+  basePath?: string;
+}
+
+export function Navbar({ dict, locale, basePath = "" }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [activeHref, setActiveHref] = useState<string | null>(null);
@@ -56,7 +67,7 @@ export function Navbar({ dict, locale }: { dict: Dictionary; locale: string }) {
 
   const navLinks = dict.nav.links.map((label, i) => ({
     label,
-    href: SECTION_HREFS[i] ?? "#",
+    href: `${basePath}${SECTION_HREFS[i] ?? "#"}`,
   }));
 
   return (

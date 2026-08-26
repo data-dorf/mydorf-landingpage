@@ -1,20 +1,3 @@
-/**
- * Theme.ts — single source of truth for Mydorf design tokens.
- *
- * Based on the supplied purple / indigo + cyan palette, with a few
- * accessibility-driven additions (marked "// adjusted"):
- *
- *  - The dark accent `#341CE9` scores only ~2.2:1 as text on `#131313`,
- *    so `accent` (used for text/icons/highlights) is brightened to `#7B5CFF`
- *    in dark mode, while `accentSolid` keeps the original `#341CE9` for
- *    button fills (white text on it scores ~8.5:1).
- *  - `foreground` / `muted` / `surface` / `border` were not in the original
- *    spec and are derived so text stays readable on the deep backgrounds.
- *
- * These values are mirrored as CSS custom properties in `globals.css`.
- * Import this file when you need the tokens in TS/JS (charts, canvas, etc.).
- */
-
 export interface ThemeTokens {
   /** Page background (the "primary" surface). */
   background: string;

@@ -1,11 +1,14 @@
 import "server-only";
 import type { Locale } from "./config";
+import type { PrivacyDict } from "./legal";
 
 /* ---------------------------------------------------------------------------
    Dictionary shape — every locale file must satisfy this interface so TH and
    EN never drift apart. Icons/colors/prices live in the components; the
    dictionary only holds translatable text, merged by array index.
 --------------------------------------------------------------------------- */
+
+export type { LegalBlock, LegalSection, PrivacyDict } from "./legal";
 
 export interface Dictionary {
   meta: {
@@ -103,6 +106,8 @@ export interface Dictionary {
     primary: string;
     secondary: string;
   };
+  /** Long-form privacy policy — content lives in dictionaries/privacy.<locale>.ts */
+  privacy: PrivacyDict;
   footer: {
     tagline: string;
     /** Company / office addresses shown under the tagline. */
