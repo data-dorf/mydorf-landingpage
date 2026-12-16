@@ -11,6 +11,7 @@ import { Pricing } from "@/components/sections/Pricing";
 import { FAQ } from "@/components/sections/FAQ";
 import { CTA } from "@/components/sections/CTA";
 import { Footer } from "@/components/Footer";
+import { fetchPlans } from "@/lib/fetch-plans";
 import { SectionFocus } from "@/components/ui/SectionFocus";
 
 export default async function Home({
@@ -21,7 +22,10 @@ export default async function Home({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
 
-  const dict = await getDictionary(locale as Locale);
+  const [dict, plans] = await Promise.all([
+    getDictionary(locale as Locale),
+    fetchPlans(),
+  ]);
 
   return (
     <>
@@ -39,7 +43,7 @@ export default async function Home({
           <Analytics dict={dict.analytics} />
         </SectionFocus>
         <SectionFocus>
-          <Pricing dict={dict.pricing} locale={locale} />
+          <Pricing dict={dict.pricing} locale={locale} plans={plans} />
         </SectionFocus>
         <SectionFocus>
           <FAQ dict={dict.faq} />
