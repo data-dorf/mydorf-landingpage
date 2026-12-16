@@ -87,6 +87,14 @@ export interface Dictionary {
     /** Shown as the price when a plan's monthlyPrice is 0. */
     free: string;
     mostPopular: string;
+    /** Plans UI (fetched from the API) */
+    trialDays: string;
+    viewAllPlans: string;
+    showMore: string;
+    showLess: string;
+    allPlansTitle: string;
+    close: string;
+    loadError: string;
     trialCta: string;
     /** Credits tab */
     creditsUnit: string;

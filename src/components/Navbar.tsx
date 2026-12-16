@@ -10,7 +10,7 @@ import { Menu, X } from "lucide-react";
 import { Button } from "./ui/Button";
 import { PreferencesMenu } from "./PreferencesMenu";
 import type { Dictionary } from "@/i18n";
-import logoMark from "@/../public/images/logo/logo-only.svg";
+import logoFull from "@/../public/images/logo/logo-full-name.png";
 import { trialLinkProps } from "@/utils/trial";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -83,14 +83,11 @@ export function Navbar({ dict, locale, basePath = "" }: NavbarProps) {
           <div className="flex items-center gap-18">
             <Link href={`/${locale}`} className="flex items-center gap-2 pl-2">
               <Image
-                src={logoMark}
+                src={logoFull}
                 alt="Mydorf"
                 priority
                 className="h-9 w-auto"
               />
-              <span className="font-jakarta text-lg font-bold tracking-tight">
-                Mydorf
-              </span>
             </Link>
 
             <ul className="hidden items-center gap-7 lg:flex">
@@ -119,7 +116,7 @@ export function Navbar({ dict, locale, basePath = "" }: NavbarProps) {
               language={dict.language}
               className="mr-1"
             />
-            <Button href="https://app.mydorf.com" variant="ghost">
+            <Button href="https://app.mydorf.com/login" variant="ghost">
               {dict.nav.login}
             </Button>
             <Button {...trialLinkProps}>{dict.nav.cta}</Button>

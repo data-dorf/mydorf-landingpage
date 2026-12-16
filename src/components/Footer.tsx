@@ -1,14 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Dictionary } from "@/i18n";
-import logoMark from "@/../public/images/logo/logo-only.svg";
+import logoFull from "@/../public/images/logo/logo-full-name.png";
 
 // hrefs indexed to match dict.footer.columns order (Product, Company, Legal)
 // and, within each, the links array. Language-independent — no matching on the
 // visible text, which changes per locale.
 const PRODUCTS_LINK = ["#features", "#pricing", "#how"];
 const COMPANY_LINK = ["https://www.datadorf.co.th/", "#contact"];
-const LEGAL_LINK = ["#", "/privacy", "#", "https://app.mydorf.com"];
+const LEGAL_LINK = ["#", "/privacy", "#", "https://app.mydorf.com/login"];
 
 const COLUMN_HREFS = [PRODUCTS_LINK, COMPANY_LINK, LEGAL_LINK];
 
@@ -36,8 +36,7 @@ export function Footer({
         <div className="grid gap-12 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
             <Link href={`/${locale}`} className="flex items-center gap-2">
-              <Image src={logoMark} alt="Mydorf" className="h-8 w-auto" />
-              <span className="text-lg font-semibold tracking-tight">Mydorf</span>
+              <Image src={logoFull} alt="Mydorf" className="h-8 w-auto" />
             </Link>
             <p className="mt-4 max-w-xs text-sm text-muted">{dict.tagline}</p>
 
