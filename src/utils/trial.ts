@@ -1,4 +1,4 @@
-export const TRIAL_URL = "https://sellsync-form.vercel.app/form?t=trial";
+export const TRIAL_URL = "https://app.mydorf.com/register";
 
 export const trialLinkProps = {
   href: TRIAL_URL,

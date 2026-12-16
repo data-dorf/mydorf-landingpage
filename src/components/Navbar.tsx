@@ -119,7 +119,7 @@ export function Navbar({ dict, locale, basePath = "" }: NavbarProps) {
               language={dict.language}
               className="mr-1"
             />
-            <Button href="https://app.mydorf.com" variant="ghost">
+            <Button href="https://app.mydorf.com/login" variant="ghost">
               {dict.nav.login}
             </Button>
             <Button {...trialLinkProps}>{dict.nav.cta}</Button>

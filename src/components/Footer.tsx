@@ -8,7 +8,7 @@ import logoMark from "@/../public/images/logo/logo-only.svg";
 // visible text, which changes per locale.
 const PRODUCTS_LINK = ["#features", "#pricing", "#how"];
 const COMPANY_LINK = ["https://www.datadorf.co.th/", "#contact"];
-const LEGAL_LINK = ["#", "/privacy", "#", "https://app.mydorf.com"];
+const LEGAL_LINK = ["#", "/privacy", "#", "https://app.mydorf.com/login"];
 
 const COLUMN_HREFS = [PRODUCTS_LINK, COMPANY_LINK, LEGAL_LINK];
 
